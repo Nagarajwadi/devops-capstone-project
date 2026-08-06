@@ -14,3 +14,4 @@ This project demonstrates modern DevOps practices by developing a customer accou
 - Docker Containerization
 - Kubernetes Deployment
 - Tekton Continuous Deployment (CD)
+
