@@ -139,7 +139,6 @@ class TestAccountService(TestCase):
         self.assertEqual(data["address"], test_account.address)
         self.assertEqual(data["phone_number"], test_account.phone_number)
 
-
     def test_read_account_not_found(self):
         """It should not Read an Account that does not exist"""
 
@@ -177,7 +176,6 @@ class TestAccountService(TestCase):
         updated = response.get_json()
         self.assertEqual(updated["phone_number"], "555-1111")
 
-
     def test_delete_account(self):
         """It should Delete an Account"""
 
@@ -189,6 +187,3 @@ class TestAccountService(TestCase):
 
         response = self.client.get(f"{BASE_URL}/{account.id}")
         self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
-
-
-
